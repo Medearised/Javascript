@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Você é brasileiro?</title>
+    <style>@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cabin:ital,wght@0,400..700;1,400..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Kaushan+Script&family=Metal+Mania&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Orbitron:wght@400..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+        body{height: 100vh;
+            width: 100vh;
+            background-image: linear-gradient(45deg, #BFEDEF, #BBC7CE);
+        }
+        .container {
+            color: #545C52;
+            padding: 15px;
+            display: flex;
+            flex-direction: column;
+            width: 230px;
+            height: 300px;
+            position: absolute;
+            box-shadow: 0px 8px 10px rgba(0, 0, 0, 0.5);
+            border-radius: 5px;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%,-50%);
+            font-family: 'roboto';
+            text-align: center; }
+
+    
+            .botao {
+            cursor: pointer;
+            border: solid 0.5px; 
+            border-radius: 5px;
+            margin: 15px;
+            padding: 10px 20px; 
+            font-size: 16px;
+            background-color: #98E2C6;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Teste de nacionalidade</h1>
+        <p>Você nasceu aonde?</p> <input type="text" name="txtpais" id="txtpais">
+        <button class="botao" onclick="calcular()">resultado</button>
+        <div id="res"></div>
+    </div>
+
+    <script>
+        function calcular() {
+            var txtp = document.getElementById('txtpais')
+            var res = document.getElementById('res')
+            var pais = String(txtp.value)
+            res.innerHTML = `Você nasceu no ${pais},`
+            if (pais == 'estados unidos') {
+                res.innerHTML = `Você nasceu nos ${pais}, `
+            }
+                if (pais == 'brasil') {
+                res.innerHTML += ' você é brasileiro.'}
+                else { res.innerHTML += ' você é estrangeiro.'
+        }
+    }
+            
+    </script>
+</body>
+</html>

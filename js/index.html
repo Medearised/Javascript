@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+</div>
+
+
+<div>
+<label for="name">Nome completo</label>
+<input id="name" name="name" type="text" placeholder="Seu nome completo" required />
+<label for="cpf">CPF</label>
+<input id="cpf" name="cpf" type="text" placeholder="000.000.000-00"
+pattern="^\d{3}\.\d{3}\.\d{3}-\d{2}$" inputmode="numeric" />
+<div class="hint">Formato: 000.000.000-00</div>
+</div>
+
+
+<div>
+<label for="estado">Estado (UF) <span class="req" aria-hidden="true">*</span></label>
+<select id="estado" name="estado" required>
+<option value="" selected disabled>Selecione</option>
+<option>AC</option><option>AL</option><option>AP</option><option>AM</option>
+<option>BA</option><option>CE</option><option>DF</option><option>ES</option>
+<option>GO</option><option>MA</option><option>MT</option><option>MS</option>
+<option>MG</option><option>PA</option><option>PB</option><option>PR</option>
+<option>PE</option><option>PI</option><option>RJ</option><option>RN</option>
+<option>RS</option><option>RO</option><option>RR</option><option>SC</option>
+<option>SP</option><option>SE</option><option>TO</option>
+</select>
+</div>
+</section>
+<label for="cidade">Cidade</label>
+<input id="cidade" name="cidade" type="text" placeholder="Sua cidade" required />
+
+<!-- Preferências -->
+<section style="margin-top: 8px;" aria-labelledby="sec-pref">
+<h2 id="sec-pref" style="font-size: 1.25rem;">Preferências</h2>
+<fieldset>
+<legend>Gênero</legend>
+<div class="inline" role="group" aria-label="Gênero">
+<label><input type="radio" name="genero" value="feminino"> Feminino</label>
+<label><input type="radio" name="genero" value="masculino"> Masculino</label>
+<label><input type="radio" name="genero" value="nao-informar" checked> Prefiro não informar</label>
+</div>
+</fieldset>
+
+
+<fieldset style="margin-top: 12px;">
+<legend>Interesses</legend>
+<div class="inline" role="group" aria-label="Interesses">
+<label><input type="checkbox" name="interesses" value="frontend"> Front-end</label>
+<label><input type="checkbox" name="interesses" value="backend"> Back-end</label>
+<label><input type="checkbox" name="interesses" value="fullstack"> Full-stack</label>
+<label><input type="checkbox" name="interesses" value="games"> Games</label>
+</div>
+</fieldset>
+</section>
+
+
+<!-- Mensagem -->
+<section class="grid" style="margin-top: 8px;" aria-labelledby="sec-msg">
+<h2 id="sec-msg" style="font-size: 1.25rem;">Mensagem</h2>
+<div>
+<label for="mensagem">Conte um pouco sobre você</label>
+<textarea id="mensagem" name="mensagem" placeholder="Escreva sua mensagem aqui..." maxlength="300" aria-describedby="hint-msg"></textarea>
+<div class="hint" id="hint-msg">Máximo de 300 caracteres.</div>
+</div>
+
+
+<div>
+<label for="arquivo">Currículo (PDF/Imagem)</label>
+<input id="arquivo" name="arquivo" type="file" accept=".pdf,.png,.jpg,.jpeg" />
+<div class="hint">Arquivos aceitos: PDF, PNG, JPG.</div>
+</div>
+</section>
+
+
+<!-- Termos e Ações -->
+<section style="margin-top: 8px;" aria-labelledby="sec-termos">
+<h2 id="sec-termos" style="font-size: 1.25rem;">Finalizar</h2>
+<label class="inline" style="align-items: flex-start; gap: 10px;">
+<input type="checkbox" id="termos" name="termos" required>
+<span>Li e aceito os <a href="#" target="_blank" rel="noopener noreferrer">termos de uso</a> e a <a href="#" target="_blank" rel="noopener noreferrer">política de privacidade</a>. <span class="req" aria-hidden="true">*</span></span>
+</label>
+
+
+<div class="actions">
+<button type="submit" class="btn-primary">Enviar</button>
+<input type="reset" value="Limpar" class="btn-secondary" />
+</div>
+<p class="footer-note">Campos marcados com <span class="req">*</span> são obrigatórios.</p>
+</section>
+</form>
+</div>
+</main>
+</body>
+</html>
